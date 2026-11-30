@@ -1,27 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="./resources/images/Font-awesome/css/fontawesome.min.css" rel="stylesheet">
   <link rel="stylesheet" type="text/css" href="styles.css">
   <script src="index.js" defer></script>
   <title>Frontend Mentor | Ping coming soon page</title>
 
 </head>
+
 <body>
-
-  We are launching soon!
-
-  Subscribe and get notified
-
-  Notify Me
-
-  &copy; Copyright Ping. All rights reserved.
-
-
+  <header>
+    <img class="logo" src="images/logo.svg" alt="Ping" />
+    <h1 class="banner-hero">We are launching <strong>soon!</strong></h1>
+    <p class="banner-text">Subscribe and get notified</p>
+  </header>
+  <main>
+    <form novalidate>
+      <label for="email" class="sr-only">E-mail</label>
+      <input class="email" type="email" placeholder="Your email address..." id="email" aria-describedby="error-msg"
+        aria-invalid="false" />
+      <p class="error-msg" id="error-msg" aria-live="polite">Please provide a valid email address</p>
+      <button aria-label="Submit email" type="submit">Notify Me</button>
+    </form>
+    <div class="dashboard-container">
+      <img class="illustration" src="images/illustration-dashboard.png" alt="graphic of a information dashboard" />
+    </div>
+  </main>
+  <footer>
+    <div class="media-container">
+      <a href="https://www.instagram.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://x.com/home" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <p>&copy; Copyright Ping. All rights reserved.</p>
+  </footer>
 </body>
+
 </html>
