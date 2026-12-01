@@ -59,10 +59,31 @@ header {
 
 .banner-text {
     font-size: var(--small-font);
-    margin: var(--spacing-100) 0;
+    margin: var(--spacing-100) 0 var(--spacing-500);
 }
 
 .illustration {
     width: 320px;
     height: auto;
+}
+
+.email {
+    display: flex;
+    justify-self: center;
+    border: 2px solid var(--color-faded-blue);
+    border-radius: var(--spacing-300);
+    width: 90%;
+    padding: .75rem;
+}
+
+.email:focus-visible {
+    outline: none;
+    border: 2px solid var(--color-faded-blue);
+}
+
+.email::placeholder {
+    position: absolute;
+    left: var(--spacing-300);
+    color: var(--color-faded-blue);
+    font-size: var(--small-font);
 }
