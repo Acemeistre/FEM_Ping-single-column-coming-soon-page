@@ -38,7 +38,22 @@ body {
     min-height: 100vh;
 }
 
+header {
+    text-align: center;
+}
+
+.banner-hero {
+    margin: var(--spacing-500) 0 0;
+    color: var(--color-dark-grey);
+    font-size: var(--large-font);
+    font-weight: 400;
+}
+
+.banner-hero strong {
+    color: black;
+}
+
 .illustration {
-    max-width: 320px;
+    width: 320px;
     height: auto;
 }
