@@ -36,6 +36,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    margin: 0; 
 }
 
 header {
@@ -62,9 +63,12 @@ header {
     margin: var(--spacing-100) 0 var(--spacing-500);
 }
 
-.illustration {
-    width: 320px;
-    height: auto;
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
 }
 
 .email {
@@ -86,4 +90,24 @@ header {
     left: var(--spacing-300);
     color: var(--color-faded-blue);
     font-size: var(--small-font);
+}
+
+.error-msg {
+    display: none;
+}
+
+.error-msg.error {
+    display: block;
+    justify-self: left;
+    left: var(--spacing-300);
+    color: var(--color-red);
+    font-size: var(--tiny-font);
+    font-style: italic;
+    margin: 0 var(--spacing-500);
+}
+
+
+.illustration {
+    width: 320px;
+    height: auto;
 }
