@@ -80,6 +80,10 @@ header {
     padding: .75rem;
 }
 
+.email.error {
+    border-color: var(--color-red);
+}
+
 .email:focus-visible {
     outline: none;
     border: 2px solid var(--color-faded-blue);
@@ -104,6 +108,25 @@ header {
     font-size: var(--tiny-font);
     font-style: italic;
     margin: 0 var(--spacing-500);
+}
+
+button {
+    font-family: inherit;
+    font-weight: 400;
+    justify-self: center;
+    text-justify: center;
+    color: white;
+    background-color: var(--color-blue);
+    border: none;
+    border-radius: var(--spacing-300);
+    width: 90%;
+    padding: .75rem;
+    margin: var(--spacing-100) var(--spacing-200);
+}
+
+button:hover {
+    cursor: pointer;
+    opacity: 75%
 }
 
 
