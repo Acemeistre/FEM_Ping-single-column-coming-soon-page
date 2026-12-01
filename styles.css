@@ -28,3 +28,17 @@
     --large-font: 1.25rem;
     --oversize-font: 3rem;
 }
+
+body {
+    font-family: "Libre Franklin", sans-serif; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.illustration {
+    max-width: 320px;
+    height: auto;
+}
