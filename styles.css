@@ -42,6 +42,10 @@ header {
     text-align: center;
 }
 
+.logo {
+    width: 3.5rem;
+}
+
 .banner-hero {
     margin: var(--spacing-500) 0 0;
     color: var(--color-dark-grey);
@@ -51,6 +55,11 @@ header {
 
 .banner-hero strong {
     color: black;
+}
+
+.banner-text {
+    font-size: var(--small-font);
+    margin: var(--spacing-100) 0;
 }
 
 .illustration {
