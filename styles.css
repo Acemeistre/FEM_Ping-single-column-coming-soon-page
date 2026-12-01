@@ -74,13 +74,15 @@ header {
 .email {
     display: flex;
     justify-self: center;
+    font-family: inherit;
     border: 2px solid var(--color-faded-blue);
     border-radius: var(--spacing-300);
     width: 90%;
     padding: .75rem;
+    text-indent: .5rem
 }
 
-.email.error {
+form.error .email {
     border-color: var(--color-red);
 }
 
@@ -91,9 +93,10 @@ header {
 
 .email::placeholder {
     position: absolute;
-    left: var(--spacing-300);
+    left: var(--spacing-200);
     color: var(--color-faded-blue);
     font-size: var(--small-font);
+    transform: translateY(2px);
 }
 
 .error-msg {
@@ -134,7 +137,31 @@ button:hover {
     height: auto;
 }
 
+footer {
+    gap: 1rem;
+}
+
+.media-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.media-container a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--spacing-400);
+  height: var(--spacing-400);
+  border: 1px solid var(--color-faded-blue);
+  border-radius: 50%;
+  color: var(--color-blue);
+  text-decoration: none;
+  margin-top: 120px;
+}
+
 .copyright {
     font-size: var(--small-font);
-    color: var(--color-dark-grey)
+    color: var(--color-dark-grey);
+    margin: var(--spacing-300) 0 0;
 }
