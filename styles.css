@@ -160,6 +160,11 @@ footer {
   margin-top: 120px;
 }
 
+.media-container a:hover {
+    background-color: var(--color-blue);
+    color: white;
+}
+
 .copyright {
     font-size: var(--small-font);
     color: var(--color-dark-grey);
