@@ -55,7 +55,7 @@ header {
 }
 
 .banner-hero strong {
-    color: black;
+    color: var(--color-dark-blue);
 }
 
 .banner-text {
@@ -129,8 +129,12 @@ button:hover {
     opacity: 75%
 }
 
-
 .illustration {
     width: 320px;
     height: auto;
+}
+
+.copyright {
+    font-size: var(--small-font);
+    color: var(--color-dark-grey)
 }
