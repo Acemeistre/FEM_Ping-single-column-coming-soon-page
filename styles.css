@@ -133,6 +133,7 @@ button:hover {
 }
 
 .illustration {
+    margin-top: 4rem;
     width: 320px;
     height: auto;
 }
@@ -169,4 +170,8 @@ footer {
     font-size: var(--small-font);
     color: var(--color-dark-grey);
     margin: var(--spacing-300) 0 0;
+}
+
+@media (min-width: 768px) {
+    
 }
