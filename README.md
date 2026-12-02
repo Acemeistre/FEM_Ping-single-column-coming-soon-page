@@ -81,10 +81,21 @@ Users should be able to:
 
 - In upcoming projects, I want to keep practicing the core DOM interaction loop—selecting elements, listening for events, and toggling state classes—until it becomes just as automatic as writing CSS.
 
-- Return to freecodecamp.org to keep practicing JavaScript as it's now easily the thing I'm lease confident in.
+- Return to freecodecamp.org to keep practicing JavaScript as it's now easily the thing I'm least confident in.
+
+### Useful resources
+- [W3Schools](https://www.w3schools.com/html/default.asp) - Quick syntax reference for Font Awesome icon integration and CSS pseudo-classes like :focus-visible.
+- [CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - Helpful visual guides for aligning responsive layouts with Flexbox and CSS Grid.
+- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) - Go-to reference for semantic HTML form elements, aria-live accessibility attributes, and JavaScript regex validation.
 
 
-## AI Collaboration
+### AI Collaboration
 
 - Tools used - Google AI.
 - Used for - debugging and brainstorming solutions.
+
+## Author
+
+- Website - [Glenn Niblett](https://acemeistre.github.io/Glenn-Portfolio/)
+- Frontend Mentor - [@Acemeistre](https://www.frontendmentor.io/profile/Acemeistre)
+- Twitter - [@Acemeistre](https://x.com/Acemeistre)
