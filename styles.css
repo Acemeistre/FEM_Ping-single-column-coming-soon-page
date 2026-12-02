@@ -76,10 +76,15 @@ header {
     justify-self: center;
     font-family: inherit;
     border: 2px solid var(--color-faded-blue);
-    border-radius: var(--spacing-300);
-    width: 90%;
+    border-radius: var(--spacing-400);
+    width: 100%;
     padding: .75rem;
     text-indent: .5rem
+}
+
+.email,
+button {
+    margin: .5rem;
 }
 
 form.error .email {
@@ -121,10 +126,9 @@ button {
     color: white;
     background-color: var(--color-blue);
     border: none;
-    border-radius: var(--spacing-300);
-    width: 90%;
-    padding: .75rem;
-    margin: var(--spacing-100) var(--spacing-200);
+    border-radius: var(--spacing-400);
+    width: 100%;
+    padding: .75rem;   
 }
 
 button:hover {
@@ -173,5 +177,30 @@ footer {
 }
 
 @media (min-width: 768px) {
-    
+    .banner-hero {
+        font-size: var(--oversize-font);
+    }
+    .banner-text {
+        font-size: var(--large-font);
+    }
+    form {
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 2fr 1fr;
+        gap: 1rem;
+    }
+
+    .email,
+    button {
+        padding: 1rem;
+    }
+
+    .email,
+    .email::placeholder,
+    button {
+        font-size: var(--standard-font);
+    }
+    .illustration {
+        width: 640px;
+    }
 }
