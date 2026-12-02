@@ -61,15 +61,15 @@ Users should be able to:
 ### What I learned
 
 #### Achievements
-- Since the starter files did not include social media icons, I integrated Font Awesome via its CDN. I learned how to structure accessible icon links using aria-label on the parent <a> tags while keeping the <i> tags purely decorative.
-- Unlike previous projects where I used raster <img> icons that required CSS filter: brightness(0) invert(1) workarounds on hover, I learned that Font Awesome <i> elements behave like regular text, allowing to use standard color and background-color properties, and keep their circular borders uniform by styling the parent <a> tags (inline-flex, equal width and height, and border-radius: 50%).
+- Since the starter files did not include social media icons, I integrated Font Awesome via its CDN. I learned how to structure accessible icon links using aria-label on the parent `<a>` tags while keeping the `<i>` tags purely decorative.
+- Unlike previous projects where I used raster `<img>` icons that required CSS filter: brightness(0) invert(1) workarounds on hover, I learned that Font Awesome `<i>` elements behave like regular text, allowing to use standard color and background-color properties, and keep their circular borders uniform by styling the parent `<a>` tags (inline-flex, equal width and height, and border-radius: 50%).
 - Building on my previous form validation work, I expanded the JavaScript logic using an if / else if / else chain to handle both empty submissions and improperly formatted email addresses with distinct, dynamic error messages injected via .textContent into an aria-live="polite" container.
 - Responsive Form Layout with CSS Grid: On mobile, I stacked the form elements cleanly with Flexbox.
 - I added intentional :focus-visible outlines across all interactive elements, customizing the outline thickness and outline-offset to match each component's shape.
 
 
 #### Challenges
-- Debugging why the input border wasn't turning red helped reiterate the difference between descendant selectors (form.error .email, where .error is toggled on the parent <form>) and compound selectors (.error-msg.error, where .error is toggled directly on the element itself).
+- Debugging why the input border wasn't turning red helped reiterate the difference between descendant selectors (form.error .email, where .error is toggled on the parent `<form>`) and compound selectors (.error-msg.error, where .error is toggled directly on the element itself).
 - Applying margins directly to the input and button caused an unintended indentation on mobile block/flex layouts. Switching the mobile form to a Flexbox column with gap kept the elements flush on small screens while transitioning cleanly to CSS Grid on larger viewports.
 
 
