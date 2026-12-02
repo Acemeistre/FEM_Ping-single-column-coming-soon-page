@@ -30,13 +30,13 @@
 }
 
 body {
-    font-family: "Libre Franklin", sans-serif; 
+    font-family: "Libre Franklin", sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    margin: 0; 
+    margin: 0;
 }
 
 header {
@@ -63,6 +63,12 @@ header {
     margin: var(--spacing-100) 0 var(--spacing-500);
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
 .sr-only {
     position: absolute;
     width: 1px;
@@ -73,18 +79,13 @@ header {
 
 .email {
     display: flex;
-    justify-self: center;
+    
     font-family: inherit;
     border: 2px solid var(--color-faded-blue);
     border-radius: var(--spacing-400);
     width: 100%;
     padding: .75rem;
     text-indent: .5rem
-}
-
-.email,
-button {
-    margin: .5rem;
 }
 
 form.error .email {
@@ -110,25 +111,25 @@ form.error .email {
 
 .error-msg.error {
     display: block;
-    justify-self: left;
+    text-align: center;
     left: var(--spacing-300);
     color: var(--color-red);
     font-size: var(--tiny-font);
     font-style: italic;
     margin: 0 var(--spacing-500);
+    transform: translateY(-.5rem);
 }
 
 button {
     font-family: inherit;
     font-weight: 400;
     justify-self: center;
-    text-justify: center;
     color: white;
     background-color: var(--color-blue);
     border: none;
     border-radius: var(--spacing-400);
     width: 100%;
-    padding: .75rem;   
+    padding: .75rem;
 }
 
 button:hover {
@@ -153,16 +154,16 @@ footer {
 }
 
 .media-container a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: var(--spacing-400);
-  height: var(--spacing-400);
-  border: 1px solid var(--color-faded-blue);
-  border-radius: 50%;
-  color: var(--color-blue);
-  text-decoration: none;
-  margin-top: 120px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--spacing-400);
+    height: var(--spacing-400);
+    border: 1px solid var(--color-faded-blue);
+    border-radius: 50%;
+    color: var(--color-blue);
+    text-decoration: none;
+    margin-top: 120px;
 }
 
 .media-container a:hover {
@@ -177,12 +178,18 @@ footer {
 }
 
 @media (min-width: 768px) {
+    .logo {
+        width: 5rem;
+    }
+
     .banner-hero {
         font-size: var(--oversize-font);
     }
+
     .banner-text {
         font-size: var(--large-font);
     }
+
     form {
         display: grid;
         grid-template-rows: 1fr;
@@ -200,6 +207,22 @@ footer {
     button {
         font-size: var(--standard-font);
     }
+    .email {
+        text-indent: 1rem
+    }
+
+    .email::placeholder {
+        left: var(--spacing-200);
+    }
+
+    .error-msg.error {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: var(--small-font);
+        margin: 0 var(--spacing-400);
+        text-align: left;
+    }
+
     .illustration {
         width: 640px;
     }
