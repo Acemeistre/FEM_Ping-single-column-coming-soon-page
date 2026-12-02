@@ -20,21 +20,11 @@ form.addEventListener("submit", (e) => {
     e.preventDefault();
     const emailValue = input.value.trim();
     // Add an if statement for empty inputs
-    if (emailValue === "") {
+    if (emailValue === "" || !emailPattern.test(emailValue)) {
         // Set a message in the text of .errorMsg for an empty input
-        errorMsg.textContent = "Whoops! Looks like you forgot to add your email";
-        // Add the .error class so CSS reveals the red border and error message
-        form.classList.add("error");
-        errorMsg.classList.add("error");
-        
-        // Tell screen readers the input currently had an invalid value
-        input.setAttribute("aria-invalid", "true");
-    }
-    // Trim extra spaces and test if the email fails our regex pattern
-    // (An empty string "" also return false, catching empty submission too)
-    else if (!emailPattern.test(emailValue)) {
-        // Set a message in the text of .errorMsg for incorrectly formatted emails
-        errorMsg.textContent = "Please provide a valid email address";
+        errorMsg.textContent = emailValue === ""
+        ? "Whoops! Looks like you forgot to add your email"
+        : "Please provide a valid email address";
         // Add the .error class so CSS reveals the red border and error message
         form.classList.add("error");
         errorMsg.classList.add("error");
@@ -50,4 +40,4 @@ form.addEventListener("submit", (e) => {
         input.setAttribute("aria-invalid", "false");
         input.value = "";
     }
-})
+});
